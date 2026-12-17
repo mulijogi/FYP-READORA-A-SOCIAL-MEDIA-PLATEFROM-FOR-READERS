@@ -6,15 +6,15 @@ Move each item as its GitHub issue state changes. Keep issue status in sync with
 
 ## To Do
 
-- [ ] [#1 — Implement Email OTP Verification for User Registration](../issues/1)
-- [ ] [#2 — Enhance Book Discovery and Genre Filtering](../issues/2)
-- [ ] [#3 — Enhance Social Posts and User Interactions](../issues/3)
-- [ ] [#4 — Improve User Profiles and Reader-Author Navigation](../issues/4)
-- [ ] [#5 — Improve Author Dashboard and Book Management](../issues/5)
-- [ ] [#6 — Improve Real-Time Chat and Messaging Experience](../issues/6)
-- [ ] [#7 — Improve Firebase Data Management and Error Handling](../issues/7)
-- [ ] [#8 — Improve Application UI Consistency and Responsiveness](../issues/8)
-- [ ] [#9 — Improve Application Testing and Release Readiness](../issues/9)
+- [ ] [#1 — Implement Email OTP Verification for User Registration](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/1)
+- [ ] [#2 — Enhance Book Discovery and Genre Filtering](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/2)
+- [ ] [#3 — Enhance Social Posts and User Interactions](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/3)
+- [ ] [#4 — Improve User Profiles and Reader-Author Navigation](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/4)
+- [ ] [#5 — Improve Author Dashboard and Book Management](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/5)
+- [ ] [#6 — Improve Real-Time Chat and Messaging Experience](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/6)
+- [ ] [#7 — Improve Firebase Data Management and Error Handling](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/7)
+- [ ] [#8 — Improve Application UI Consistency and Responsiveness](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/8)
+- [ ] [#9 — Improve Application Testing and Release Readiness](https://github.com/mulijogi/FYP-READORA-A-SOCIAL-MEDIA-PLATEFROM-FOR-READERS/issues/9)
 
 ## In Progress
 
