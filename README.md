@@ -31,7 +31,7 @@ The project is built as a Flutter mobile application and uses Firebase services 
 - **Client:** Flutter / Dart
 - **Backend services:** Firebase (Authentication, Cloud Firestore and Storage are the project's documented integration areas)
 - **State management/navigation:** GetX
-- **Development:** Visual Studio Code or Android Studio
+- **Development:** Visual Studio Code 
 
 ## Repository structure
 
